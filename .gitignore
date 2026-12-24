@@ -1,0 +1,24 @@
+# Altium Designer
+History/
+__Previews/
+Project Logs for */
+*.SchDocPreview
+*.PcbDocPreview
+*.PrjPcbStructure
+*.LOG
+*.log
+*.tmp
+~$*
+
+# Firmware / Build Artifacts (if added later)
+.pio/
+build/
+*.bin
+*.elf
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
